@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+  <title>Sức Khoẻ Thường Thức — Tìm Sản Phẩm Trong Video Theo Mã Số</title>
+  <meta name="description" content="Trang tra cứu nhanh sản phẩm & dụng cụ hỗ trợ chăm sóc sức khoẻ được nhắc trong video của kênh Sức Khoẻ Thường Thức theo Mã số." />
+  <meta name="theme-color" content="#0B4F4A" />
+  <style>
+    :root {
+      --teal-dark: #0B4F4A;
+      --teal-main: #0D7A6F;
+      --teal-light: #E8F6F3;
+      --cream-bg: #F6FAF9;
+      --card-bg: #FFFFFF;
+      --ink: #0F1F2E;
+      --muted: #4A6074;
+      --shopee: #EE4D2D;
+      --shopee-dark: #D73818;
+      --red-badge: #DC1E1E;
+      --border: #CFE3DF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--cream-bg);
+      color: var(--ink);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .hero {
+      background: linear-gradient(145deg, var(--teal-dark) 0%, var(--teal-main) 100%);
+      color: #fff;
+      padding: 20px 16px 24px;
+      text-align: center;
+      border-bottom: 4px solid #8CE0D4;
+    }
+    .brand-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+    .cross-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: #fff;
+      color: var(--teal-dark);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 24px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: 1.38rem;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+    }
+    .hero p {
+      margin: 6px auto 0;
+      max-width: 540px;
+      font-size: 0.98rem;
+      color: #E2F7F3;
+    }
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0 14px 36px;
+    }
+    .search-card {
+      background: var(--card-bg);
+      border-radius: 18px;
+      padding: 14px;
+      margin-top: -16px;
+      box-shadow: 0 8px 24px rgba(11, 79, 74, 0.14);
+      border: 2px solid var(--teal-main);
+      position: sticky;
+      top: 8px;
+      z-index: 20;
+    }
+    .search-label {
+      display: block;
+      font-weight: 800;
+      font-size: 1.02rem;
+      color: var(--teal-dark);
+      margin-bottom: 8px;
+    }
+    .search-box {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .search-input {
+      flex: 1;
+      font-size: 1.18rem;
+      font-weight: 700;
+      padding: 13px 14px;
+      border: 2.5px solid #9CC7C0;
+      border-radius: 13px;
+      color: var(--ink);
+      background: #FAFEFD;
+      outline: none;
+      min-width: 0;
+    }
+    .search-input:focus {
+      border-color: var(--red-badge);
+      background: #FFFDF7;
+      box-shadow: 0 0 0 3px rgba(220, 30, 30, 0.14);
+    }
+    .clear-btn {
+      background: #EEF4F3;
+      color: var(--ink);
+      border: 1px solid #C5D8D4;
+      border-radius: 12px;
+      padding: 13px 14px;
+      font-size: 0.96rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .quick-codes {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      padding: 10px 2px 2px;
+      scrollbar-width: thin;
+    }
+    .chip {
+      border: 1.5px solid var(--border);
+      background: var(--teal-light);
+      color: var(--teal-dark);
+      font-weight: 800;
+      font-size: 0.92rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .chip.active {
+      background: var(--teal-dark);
+      color: #fff;
+      border-color: var(--teal-dark);
+    }
+    .cat-bar {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      margin: 14px 0 8px;
+      padding-bottom: 4px;
+    }
+    .status-bar {
+      font-size: 0.94rem;
+      color: var(--muted);
+      margin: 10px 4px 12px;
+      font-weight: 600;
+    }
+    .card {
+      background: var(--card-bg);
+      border-radius: 18px;
+      padding: 16px;
+      margin-bottom: 14px;
+      border: 2px solid var(--border);
+      box-shadow: 0 3px 12px rgba(12, 32, 46, 0.05);
+    }
+    .card.exact-match {
+      border-color: var(--red-badge);
+      background: #FFFDF8;
+      box-shadow: 0 6px 20px rgba(220, 30, 30, 0.14);
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+    .code-pill {
+      background: var(--red-badge);
+      color: #fff;
+      font-weight: 900;
+      font-size: 1.08rem;
+      padding: 5px 14px;
+      border-radius: 999px;
+      letter-spacing: 0.4px;
+    }
+    .cat-pill {
+      background: var(--teal-light);
+      color: var(--teal-dark);
+      font-size: 0.86rem;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+    .prod-name {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--ink);
+      margin: 6px 0 4px;
+    }
+    .store-line {
+      font-size: 0.93rem;
+      font-weight: 700;
+      color: #157347;
+      margin-bottom: 6px;
+    }
+    .video-ref {
+      font-size: 0.92rem;
+      color: var(--muted);
+      background: #F4F8F7;
+      padding: 8px 11px;
+      border-radius: 10px;
+      margin: 8px 0 12px;
+    }
+    .supp-note {
+      font-size: 0.88rem;
+      color: #8A3B08;
+      background: #FFF4E5;
+      border: 1px solid #F5C88C;
+      padding: 8px 11px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+    .buy-btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: var(--shopee);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.1rem;
+      padding: 14px 16px;
+      border-radius: 14px;
+      margin-top: 8px;
+      box-shadow: 0 4px 12px rgba(238, 77, 45, 0.28);
+    }
+    .buy-btn:active, .buy-btn:hover {
+      background: var(--shopee-dark);
+    }
+    .care-hint {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 9px;
+    }
+    .empty-box {
+      background: #fff;
+      border: 2px dashed #B5D2CD;
+      border-radius: 16px;
+      padding: 22px 16px;
+      text-align: center;
+      font-size: 1.02rem;
+      color: var(--ink);
+    }
+    footer {
+      margin-top: 26px;
+      background: #EAF3F1;
+      border-radius: 16px;
+      padding: 16px;
+      font-size: 0.88rem;
+      color: #2E4456;
+    }
+    footer p { margin: 6px 0; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="brand-row">
+      <span class="cross-badge">+</span>
+      <h1>Sức Khoẻ Thường Thức</h1>
+    </div>
+    <p>Gõ đúng <strong>số Mã</strong> trong video (ví dụ <strong>03</strong>, <strong>15</strong>, <strong>22</strong>) để mở thẳng sản phẩm chính hãng trên App Shopee</p>
+  </header>
+
+  <main class="wrap">
+    <section class="search-card" aria-label="Tìm kiếm theo Mã số">
+      <label class="search-label" for="codeInput">🔎 Gõ số Mã hoặc tên sản phẩm:</label>
+      <div class="search-box">
+        <input id="codeInput" class="search-input" type="search" inputmode="search" autocomplete="off"
+               placeholder="Ví dụ: 03, 15, 22 hoặc máy đo..." />
+        <button id="clearBtn" class="clear-btn" type="button">Tất cả</button>
+      </div>
+      <div id="quickCodes" class="quick-codes" aria-label="Mã nhanh"></div>
+    </section>
+
+    <div id="catBar" class="cat-bar" aria-label="Nhóm dụng cụ"></div>
+    <div id="statusBar" class="status-bar"></div>
+    <div id="listContainer"></div>
+
+    <footer>
+      <p><strong>🛡️ Lưu ý Y khoa:</strong> Nội dung mang tính thông tin, tham khảo; không thay thế chẩn đoán và điều trị của bác sĩ. Nếu có triệu chứng bất thường, bạn hãy đến cơ sở y tế gần nhất.</p>
+      <p><strong>ℹ️ Minh bạch Tiếp thị liên kết:</strong> Đây là liên kết tiếp thị liên kết; kênh có thể nhận hoa hồng nhỏ khi bạn đặt mua qua link mà giá sản phẩm bạn trả không đổi. Các sản phẩm trên trang chỉ là dụng cụ/vật dụng hỗ trợ thói quen sinh hoạt hằng ngày.</p>
+    </footer>
+  </main>
+
+  <script id="skttCatalogData" type="application/json">{"channel_name": "Sức Khoẻ Thường Thức", "bio_url": "https://phamvietdat888-droid.github.io/Suckhoethuongthuc/", "medical_disclaimer": "Nội dung mang tính thông tin, tham khảo; không thay thế chẩn đoán và điều trị của bác sĩ. Nếu có triệu chứng bất thường, bạn hãy đến cơ sở y tế gần nhất.", "supplement_disclaimer": "Thực phẩm này không phải là thuốc, không có tác dụng thay thế thuốc chữa bệnh.", "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết; kênh có thể nhận hoa hồng nhỏ khi bạn đặt mua qua link mà giá sản phẩm bạn trả không đổi.", "updated_at": "2026-12-27 23:36 (+07:00)", "ready_count": 16, "ready_items": [{"code": "26", "code_num": 26, "label": "Mã 26", "video_title": "Viêm mũi dị ứng và cảm lạnh: 3 điểm phân biệt cực nhanh", "category_id": "giac_ngu_giu_am", "category_label": "Giữ ấm & Giấc ngủ", "store": "Famapro Official Store", "has_supplement": false, "products": [{"name": "[COMBO 10 HỘP] Khẩu trang y tế 3 lớp Famapro 5D Mask quai thun hộp 10 cái", "url": "https://s.shopee.vn/9pgz55tXPv"}]}, {"code": "24", "code_num": 24, "label": "Mã 24", "video_title": "Căng Thẳng Cuối Năm: Vì Sao Ngồi Yên TIM VẪN ĐẬP NHANH?", "category_id": "thiet_bi", "category_label": "Máy đo & Dụng cụ", "store": "Xiaomi Official Store", "has_supplement": false, "products": [{"name": "Đồng hồ thông minh Xiaomi Smart Band 11", "url": "https://s.shopee.vn/80FKtsFmqb"}]}, {"code": "23", "code_num": 23, "label": "Mã 23", "video_title": "Uống Bia Đỏ Mặt Ngay Ly Đầu: Vì Sao KHÔNG PHẢI MÁU TỐT?", "category_id": "bep_dinh_duong", "category_label": "Bếp sạch & Nước ấm", "store": "Gian hàng chính hãng Shopee", "has_supplement": false, "products": [{"name": "Trà Gừng Túi Lọc Hùng Phát", "url": "https://s.shopee.vn/40j8ROMDvJ"}]}, {"code": "22", "code_num": 22, "label": "Mã 22", "video_title": "Đi Tất Khi Ngủ Mùa Đông: 5 Nhóm Người CẦN TRÁNH NGAY", "category_id": "giac_ngu_giu_am", "category_label": "Giữ ấm & Giấc ngủ", "store": "ONOFF Official Store", "has_supplement": false, "products": [{"name": "Combo 5 đôi tất vớ Cổ ngắn mỏng mịn Cotton thoáng khí thấm hút mồ hôi", "url": "https://s.shopee.vn/6And1J78SG"}]}, {"code": "20", "code_num": 20, "label": "Mã 20", "video_title": "Nước Tẩy Rửa Bắn Vào Mắt: Xả Nước Ngay 15 Phút CỨU GIÁC MẠC", "category_id": "thiet_bi", "category_label": "Máy đo & Dụng cụ", "store": "Cao Sơn - 3M Store", "has_supplement": false, "products": [{"name": "Kính Bảo Hộ Chống Hóa Chất Văng Bắn 3M 1621 Và 1621AF Chống Đọng Sương", "url": "https://s.shopee.vn/7Ag8cyKJUM"}]}, {"code": "16", "code_num": 16, "label": "Mã 16", "video_title": "Tự uống Biotin trị rụng tóc: Coi chừng sai lệch xét nghiệm", "category_id": "cham_soc", "category_label": "Chăm sóc hằng ngày", "store": "Cocoon Vietnam Chính Hãng Shopee Mall", "has_supplement": false, "products": [{"name": "Bigsize Dầu Gội Bưởi Cocoon 500ml", "url": "https://s.shopee.vn/8poKKGw5l3"}]}, {"code": "15", "code_num": 15, "label": "Mã 15", "video_title": "Quên Giữ Ấm Bàn Chân Mùa Rét: Coi CHỪNG CO MẠCH TĂNG ÁP", "category_id": "giac_ngu_giu_am", "category_label": "Giữ ấm & Giấc ngủ", "store": "UNDERCOOL Shopee Mall Chính Hãng", "has_supplement": false, "products": [{"name": "Set 5 Đôi Tất Vớ Len Lót Lông Giữ Nhiệt UNDERCOOL", "url": "https://s.shopee.vn/1gL9n3Kjk4"}]}, {"code": "14", "code_num": 14, "label": "Mã 14", "video_title": "4 Thói Quen Ban Ngày Âm Thầm LÀM RÁCH 2 TRIỆU LÕI Lọc Thận", "category_id": "bep_dinh_duong", "category_label": "Bếp sạch & Nước ấm", "store": "Inochi Việt Nam Mall Chính Hãng", "has_supplement": false, "products": [{"name": "Bình Nước Inochi", "url": "https://s.shopee.vn/1W1jabyPYK"}]}, {"code": "13", "code_num": 13, "label": "Mã 13", "video_title": "Bánh Mì Pate Bày Tủ Kính: Vì Sao Salmonella NHÂN ĐÔI NHANH?", "category_id": "bep_dinh_duong", "category_label": "Bếp sạch & Nước ấm", "store": "Inochi Việt Nam Mall Chính Hãng", "has_supplement": false, "products": [{"name": "Combo 5 Hộp Chữ Nhật Đựng Thực Phẩm Tủ Lạnh Inochi", "url": "https://s.shopee.vn/7KzWXPUcGP"}]}, {"code": "12", "code_num": 12, "label": "Mã 12", "video_title": "Thuốc giảm đau khớp mùa lạnh: Coi chừng chảy máu dạ dày", "category_id": "bep_dinh_duong", "category_label": "Bếp sạch & Nước ấm", "store": "INOCHI - Cửa Hàng Chính Hãng Shopee Mall", "has_supplement": false, "products": [{"name": "Hộp Đựng Thuốc Gia Đình INOCHI Okina", "url": "https://s.shopee.vn/qm2cJMB4B"}]}, {"code": "11", "code_num": 11, "label": "Mã 11", "video_title": "Làm đẹp cấp tốc đón Tết: Bỏng da và tắc mạch tiêm filler", "category_id": "cham_soc", "category_label": "Chăm sóc hằng ngày", "store": "Cetaphil Official Store", "has_supplement": false, "products": [{"name": "Sữa Rửa Mặt Dịu Lành Không Xà Phòng Cetaphil Gentle Skin Cleanser Chính Hãng", "url": "https://s.shopee.vn/W9CCiQ5X8"}]}, {"code": "10", "code_num": 10, "label": "Mã 10", "video_title": "Đi Chân Đất Ngoài Vườn: Coi Chừng GIUN LƯƠN CHUI QUA DA", "category_id": "cham_soc", "category_label": "Chăm sóc hằng ngày", "store": "Biti's Official Store", "has_supplement": false, "products": [{"name": "Dép Nhựa Đúc EVA Chống Trượt Đi Mưa Làm Vườn Biti's Chính Hãng", "url": "https://s.shopee.vn/3qPe9vexcz"}]}, {"code": "07", "code_num": 7, "label": "Mã 07", "video_title": "Da khô mốc, ngứa rát mùa lạnh: Sai lầm khi tắm nước nóng", "category_id": "cham_soc", "category_label": "Chăm sóc hằng ngày", "store": "Gian hàng chính hãng Shopee", "has_supplement": false, "products": [{"name": "Kem Dưỡng Ẩm Phục Hồi Da La Roche-Posay Cicaplast Baume B5+ Chính Hãng", "url": "https://s.shopee.vn/5LEQJdF6ik"}]}, {"code": "06", "code_num": 6, "label": "Mã 06", "video_title": "Cà phê kèm nước tăng lực: Ngưỡng 400 mg caffeine hại tim", "category_id": "bep_dinh_duong", "category_label": "Bếp sạch & Nước ấm", "store": "Gian hàng chính hãng Shopee", "has_supplement": false, "products": [{"name": "Bình Giữ Nhiệt Lock&Lock Energetic One-Touch LHC3249 Chính Hãng", "url": "https://s.shopee.vn/7fcL628Pok"}]}, {"code": "04", "code_num": 4, "label": "Mã 04", "video_title": "Da cổ, nách sẫm màu dày nhung: Dấu hiệu kháng insulin sớm", "category_id": "thiet_bi", "category_label": "Máy đo & Dụng cụ", "store": "Gian hàng chính hãng Shopee", "has_supplement": false, "products": [{"name": "Cân Sức Khoẻ Điện Tử Thông Minh Xiaomi Mijia S400 chính hãng", "url": "https://s.shopee.vn/5VXq6wklf3"}]}, {"code": "03", "code_num": 3, "label": "Mã 03", "video_title": "Uống Thuốc Huyết Áp Đều Vẫn Trồi Sụt: 4 THỦ PHẠM MÙA LẠNH", "category_id": "thiet_bi", "category_label": "Máy đo & Dụng cụ", "store": "Gian hàng chính hãng Shopee", "has_supplement": false, "products": [{"name": "Máy Đo Huyết Áp Bắp Tay Tự Động OMRON HEM-7156 Thế Hệ Mới", "url": "https://s.shopee.vn/8poI4SUaix"}]}], "updating_codes": [{"code": "25", "label": "Mã 25", "video_title": "Thủng dạ dày vì cố chịu đau bụng ôn thi cuối năm"}, {"code": "21", "label": "Mã 21", "video_title": "Chó Mèo Cào Xước Nhẹ: Vì Sao CẦN RỬA 15 PHÚT & Tiêm Phòng?"}, {"code": "19", "label": "Mã 19", "video_title": "Đốt Than Phòng Kín Mùa Rét: Vì Sao Khí Co CƯỚP GHẾ HỒNG CẦU?"}, {"code": "18", "label": "Mã 18", "video_title": "Đường huyết lúc cao lúc thấp mùa lạnh: 4 công tắc ẩn"}, {"code": "17", "label": "Mã 17", "video_title": "Ăn khuya sát giờ ngủ: Nằm nghiêng bên nào tránh trào ngược?"}, {"code": "09", "label": "Mã 09", "video_title": "Ù Tai Nghe Kém Một Bên Mùa Lạnh: ĐỪNG BỎ LỠ 72 GIỜ VÀNG"}, {"code": "08", "label": "Mã 08", "video_title": "Méo Miệng Mùa Rét: Phân Biệt LIỆT DÂY 7 Với ĐỘT QUỴ NÃO"}, {"code": "05", "label": "Mã 05", "video_title": "Tự uống thuốc trị viêm xoang: Coi chừng ổ mủ tràn hốc mắt"}, {"code": "02", "label": "Mã 02", "video_title": "Đau mỏi cổ vai lưng mất ngủ: Vòng xoắn cơ siết mạch máu"}, {"code": "01", "label": "Mã 01", "video_title": "Chảy máu chân răng dù đánh 3 lần ngày: Sai ở cách chải"}]}</script>
+  <script>
+    (function () {
+      var DATA = JSON.parse(document.getElementById('skttCatalogData').textContent);
+      var ITEMS = DATA.ready_items || [];
+      var UPDATING = DATA.updating_codes || [];
+      var input = document.getElementById('codeInput');
+      var clearBtn = document.getElementById('clearBtn');
+      var listEl = document.getElementById('listContainer');
+      var statusEl = document.getElementById('statusBar');
+      var quickEl = document.getElementById('quickCodes');
+      var catEl = document.getElementById('catBar');
+      var activeCat = 'all';
+
+      function norm(s) {
+        return String(s || '').toLowerCase()
+          .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+          .replace(/đ/g, 'd').trim();
+      }
+
+      function extractCodeDigits(q) {
+        var m = norm(q).match(/^(?:ma\s*|sk\s*)?0*(\d{1,3})$/);
+        return m ? parseInt(m[1], 10) : null;
+      }
+
+      function esc(s) {
+        var d = document.createElement('div');
+        d.textContent = String(s || '');
+        return d.innerHTML;
+      }
+
+      var cats = [
+        { id: 'all', label: 'Tất cả (' + ITEMS.length + ')' },
+        { id: 'thiet_bi', label: 'Máy đo & Dụng cụ' },
+        { id: 'giac_ngu_giu_am', label: 'Giữ ấm & Giấc ngủ' },
+        { id: 'bep_dinh_duong', label: 'Bếp sạch & Nước ấm' },
+        { id: 'cham_soc', label: 'Chăm sóc hằng ngày' }
+      ];
+
+      function renderCats() {
+        catEl.innerHTML = cats.map(function (c) {
+          return '<button type="button" class="chip' + (activeCat === c.id ? ' active' : '') +
+            '" data-cat="' + c.id + '">' + esc(c.label) + '</button>';
+        }).join('');
+      }
+
+      quickEl.innerHTML = ITEMS.slice(0, 12).map(function (it) {
+        return '<button type="button" class="chip" data-code="' + esc(it.code) + '">Mã ' + esc(it.code) + '</button>';
+      }).join('');
+
+      function render() {
+        var rawQ = input.value.trim();
+        var nq = norm(rawQ);
+        var codeNum = extractCodeDigits(rawQ);
+
+        var filtered = ITEMS.filter(function (it) {
+          if (activeCat !== 'all' && it.category_id !== activeCat) return false;
+          if (!nq) return true;
+          if (codeNum !== null && it.code_num === codeNum) return true;
+          var hay = norm(it.label + ' ' + it.code + ' ' + it.video_title + ' ' + it.store + ' ' +
+            it.products.map(function (p) { return p.name; }).join(' '));
+          return hay.indexOf(nq) !== -1;
+        });
+
+        if (codeNum !== null) {
+          filtered.sort(function (a, b) {
+            return (b.code_num === codeNum ? 1 : 0) - (a.code_num === codeNum ? 1 : 0);
+          });
+        }
+
+        if (!filtered.length) {
+          var upd = codeNum !== null ? UPDATING.find(function (u) { return parseInt(u.code, 10) === codeNum; }) : null;
+          if (upd) {
+            statusEl.textContent = 'Tìm thấy ' + upd.label + ' (đang cập nhật đường dẫn)';
+            listEl.innerHTML = '<div class="empty-box"><strong>⏳ ' + esc(upd.label) + '</strong> (' + esc(upd.video_title) +
+              ')<br/><br/>Đường dẫn gian hàng chính hãng cho mã này đang được kênh cập nhật. Mời cô chú anh chị xem các mã khác hoặc quay lại sau ít phút nhé!</div>';
+            return;
+          }
+          statusEl.textContent = 'Không tìm thấy mã phù hợp';
+          listEl.innerHTML = '<div class="empty-box">Chưa tìm thấy sản phẩm khớp với từ khóa <strong>"' + esc(rawQ) +
+            '"</strong>.<br/>Cô chú anh chị hãy bấm nút <strong>"Tất cả"</strong> để xem toàn bộ danh sách Mã nhé!</div>';
+          return;
+        }
+
+        statusEl.textContent = rawQ
+          ? ('Kết quả cho "' + rawQ + '": ' + filtered.length + ' danh mục')
+          : ('Đang hiển thị ' + filtered.length + ' danh mục sản phẩm chính hãng (mới nhất ở trên)');
+
+        listEl.innerHTML = filtered.map(function (it) {
+          var isExact = (codeNum !== null && it.code_num === codeNum);
+          var btns = it.products.map(function (p, idx) {
+            var btnLabel = it.products.length > 1
+              ? ('Mở App Shopee — Món #' + (idx + 1))
+              : 'Bấm Mở Thẳng App Shopee';
+            return '<div class="prod-name">' + esc(p.name) + '</div>' +
+              '<a class="buy-btn" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">🛒 ' + esc(btnLabel) + '</a>';
+          }).join('');
+          var supp = it.has_supplement
+            ? ('<div class="supp-note">⚠️ ' + esc(DATA.supplement_disclaimer) + '</div>')
+            : '';
+          return '<article class="card' + (isExact ? ' exact-match' : '') + '">' +
+            '<div class="card-top">' +
+              '<span class="code-pill">' + esc(it.label) + '</span>' +
+              '<span class="cat-pill">' + esc(it.category_label) + '</span>' +
+            '</div>' +
+            '<div class="store-line">✓ ' + esc(it.store) + '</div>' +
+            supp +
+            btns +
+            '<div class="video-ref">🎬 Nhắc trong video: ' + esc(it.video_title) + '</div>' +
+            '<div class="care-hint">💙 Sản phẩm chỉ hỗ trợ sinh hoạt hằng ngày, không thay thế việc khám bác sĩ.</div>' +
+          '</article>';
+        }).join('');
+      }
+
+      input.addEventListener('input', render);
+      clearBtn.addEventListener('click', function () {
+        input.value = '';
+        activeCat = 'all';
+        renderCats();
+        render();
+        input.focus();
+      });
+      quickEl.addEventListener('click', function (e) {
+        var c = e.target && e.target.getAttribute('data-code');
+        if (c) {
+          activeCat = 'all';
+          renderCats();
+          input.value = c;
+          render();
+        }
+      });
+      catEl.addEventListener('click', function (e) {
+        var cat = e.target && e.target.getAttribute('data-cat');
+        if (cat) {
+          activeCat = cat;
+          renderCats();
+          render();
+        }
+      });
+
+      var params = new URLSearchParams(window.location.search);
+      var initCode = params.get('ma') || params.get('code') || (window.location.hash || '').replace('#', '');
+      if (initCode) input.value = decodeURIComponent(initCode);
+      renderCats();
+      render();
+    })();
+  </script>
+</body>
+</html>
