@@ -4,9 +4,633 @@
   "medical_disclaimer": "Nội dung mang tính thông tin, tham khảo; không thay thế chẩn đoán và điều trị của bác sĩ. Nếu có triệu chứng bất thường, bạn hãy đến cơ sở y tế gần nhất.",
   "supplement_disclaimer": "Thực phẩm này không phải là thuốc, không có tác dụng thay thế thuốc chữa bệnh.",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết; kênh có thể nhận hoa hồng nhỏ khi bạn đặt mua qua link mà giá sản phẩm bạn trả không đổi.",
-  "updated_at": "2026-12-28 21:01 (+07:00)",
-  "ready_count": 29,
+  "updated_at": "2026-12-28 21:13 (+07:00)",
+  "ready_count": 68,
   "ready_items": [
+    {
+      "code": "68",
+      "code_num": 68,
+      "label": "Mã 68",
+      "video_title": "Viêm cơ tim cấp do cúm A: 4 cờ đỏ đừng nằm chờ hết sốt",
+      "category_id": "thiet_bi",
+      "category_label": "Máy đo & Dụng cụ",
+      "store": "HOMCA Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Nhiệt Kế Điện Tử Đầu Mềm Microlife MT550",
+          "url": "https://s.shopee.vn/gSlxFU7aF"
+        }
+      ]
+    },
+    {
+      "code": "67",
+      "code_num": 67,
+      "label": "Mã 67",
+      "video_title": "Bẻ Cổ Kêu Rắc Rắc: Nguy Cơ RÁCH MẠCH MÁU CỔ Gây Đột Quỵ",
+      "category_id": "giac_ngu_giu_am",
+      "category_label": "Giữ ấm & Giấc ngủ",
+      "store": "HAPAKU VIET NAM",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Đai Chườm Ấm Thảo Dược Cổ Vai Gáy Cắm Điện HAPAKU",
+          "url": "https://s.shopee.vn/5LEbWKdZHb"
+        }
+      ]
+    },
+    {
+      "code": "66",
+      "code_num": 66,
+      "label": "Mã 66",
+      "video_title": "Ngủ Đủ 8 Tiếng Vẫn Mệt Rã Rời: Coi Chừng NGƯNG THỞ KHI NGỦ",
+      "category_id": "giac_ngu_giu_am",
+      "category_label": "Giữ ấm & Giấc ngủ",
+      "store": "EMA Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Gối Nằm Nghiêng Công Thái Học Nâng Đỡ Cổ Vai EMA",
+          "url": "https://s.shopee.vn/8AYfomiOuU"
+        }
+      ]
+    },
+    {
+      "code": "65",
+      "code_num": 65,
+      "label": "Mã 65",
+      "video_title": "Triệu Chứng Giống Đột Quỵ Tự Hết: CƠN BÁO ĐỘNG 48 Giờ",
+      "category_id": "thiet_bi",
+      "category_label": "Máy đo & Dụng cụ",
+      "store": "OMRON HEALTHCARE OFFICIAL",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Máy Đo Huyết Áp Bắp Tay Tự Động OMRON HEM-7156",
+          "url": "https://s.shopee.vn/8poI4SUaix"
+        }
+      ]
+    },
+    {
+      "code": "64",
+      "code_num": 64,
+      "label": "Mã 64",
+      "video_title": "Ngâm Chân Nước Nóng Mùa Lạnh: AI TUYỆT ĐỐI NÊN TRÁNH?",
+      "category_id": "giac_ngu_giu_am",
+      "category_label": "Giữ ấm & Giấc ngủ",
+      "store": "Gian hàng chính hãng Shopee",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Combo 5 Đôi Tất Vớ Cổ Ngắn Cotton Mỏng Mịn Thoáng Khí",
+          "url": "https://s.shopee.vn/6And1J78SG"
+        }
+      ]
+    },
+    {
+      "code": "63",
+      "code_num": 63,
+      "label": "Mã 63",
+      "video_title": "Đo Huyết Áp Tay Trái Hay Tay Phải Mới ĐÚNG CHUẨN?",
+      "category_id": "thiet_bi",
+      "category_label": "Máy đo & Dụng cụ",
+      "store": "OMRON HEALTHCARE OFFICIAL",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Máy Đo Huyết Áp Bắp Tay Tự Động OMRON HEM-7156",
+          "url": "https://s.shopee.vn/8poI4SUaix"
+        }
+      ]
+    },
+    {
+      "code": "62",
+      "code_num": 62,
+      "label": "Mã 62",
+      "video_title": "Cạo gió mùa lạnh: \"Rút gió độc\" hay vỡ mạch máu?",
+      "category_id": "giac_ngu_giu_am",
+      "category_label": "Giữ ấm & Giấc ngủ",
+      "store": "UNDERCOOL Official",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Set 5 Đôi Tất Vớ Len Lót Lông Giữ Nhiệt UNDERCOOL",
+          "url": "https://s.shopee.vn/1gL9n3Kjk4"
+        }
+      ]
+    },
+    {
+      "code": "61",
+      "code_num": 61,
+      "label": "Mã 61",
+      "video_title": "Axit Uric Cao Mùa Lạnh Dù Ít Thịt Đỏ: THỦ PHẠM GIẤU MẶT",
+      "category_id": "bep_dinh_duong",
+      "category_label": "Bếp sạch & Nước ấm",
+      "store": "Lock&Lock Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Bình Giữ Nhiệt Lock&Lock Energetic One-Touch LHC3249",
+          "url": "https://s.shopee.vn/7fcL628Pok"
+        }
+      ]
+    },
+    {
+      "code": "60",
+      "code_num": 60,
+      "label": "Mã 60",
+      "video_title": "Viêm Phổi Người Già: Không Sốt Nhưng LÚ LẪN CỰC NGUY",
+      "category_id": "cham_soc",
+      "category_label": "Chăm sóc hằng ngày",
+      "store": "Microlife E-store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Máy Đo Nồng Độ Oxy Máu SpO2 Kẹp Ngón Tay Microlife OXY 200",
+          "url": "https://s.shopee.vn/AAJrGwWIUb"
+        }
+      ]
+    },
+    {
+      "code": "59",
+      "code_num": 59,
+      "label": "Mã 59",
+      "video_title": "Vi khuẩn HP & bát nước chấm chung: Giải mã 3D dạ dày",
+      "category_id": "cham_soc",
+      "category_label": "Chăm sóc hằng ngày",
+      "store": "JYooHome Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Set 5 Đôi Đũa Inox 304 Kháng Khuẩn Chống Ẩm Mốc JYooHome",
+          "url": "https://s.shopee.vn/70MpVBu0MX"
+        }
+      ]
+    },
+    {
+      "code": "58",
+      "code_num": 58,
+      "label": "Mã 58",
+      "video_title": "Nốt ruồi to nhanh đổi màu: Soi ngay 5 dấu hiệu ABCDE",
+      "category_id": "cham_soc",
+      "category_label": "Chăm sóc hằng ngày",
+      "store": "La Roche-Posay Chính Hãng",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Kem Chống Nắng Bảo Vệ Da La Roche-Posay Anthelios XL 50ml",
+          "url": "https://s.shopee.vn/1LiSkzI1dT"
+        }
+      ]
+    },
+    {
+      "code": "57",
+      "code_num": 57,
+      "label": "Mã 57",
+      "video_title": "4 Nhóm Người Dễ BỎ SÓT BỆNH THẬN Giai Đoạn Đầu Âm Thầm",
+      "category_id": "thiet_bi",
+      "category_label": "Máy đo & Dụng cụ",
+      "store": "OMRON HEALTHCARE OFFICIAL",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Máy Đo Huyết Áp Bắp Tay Tự Động OMRON HEM-7156",
+          "url": "https://s.shopee.vn/8poI4SUaix"
+        }
+      ]
+    },
+    {
+      "code": "56",
+      "code_num": 56,
+      "label": "Mã 56",
+      "video_title": "Vỡ nhiệt kế thuỷ ngân: Cấm dùng chổi quét và máy hút bụi!",
+      "category_id": "thiet_bi",
+      "category_label": "Máy đo & Dụng cụ",
+      "store": "HOMCA Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Nhiệt Kế Điện Tử Đầu Mềm Không Thủy Ngân Microlife MT550",
+          "url": "https://s.shopee.vn/gSlxFU7aF"
+        }
+      ]
+    },
+    {
+      "code": "55",
+      "code_num": 55,
+      "label": "Mã 55",
+      "video_title": "Tự Uống Vitamin D Liều Cao: Coi Chừng Thừa Canxi Hại Thận",
+      "category_id": "bep_dinh_duong",
+      "category_label": "Bếp sạch & Nước ấm",
+      "store": "Inochi Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Hộp Đựng Thuốc Gia Đình Chia Ngăn Inochi Okina",
+          "url": "https://s.shopee.vn/qm2cJMB4B"
+        }
+      ]
+    },
+    {
+      "code": "54",
+      "code_num": 54,
+      "label": "Mã 54",
+      "video_title": "Nước Tiểu Nâu Trà Sau Tập Gym: Cờ Đỏ Tiêu Cơ Vân Cấp",
+      "category_id": "bep_dinh_duong",
+      "category_label": "Bếp sạch & Nước ấm",
+      "store": "Inochi Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Bình Nước Thể Thao Chia Vạch Nhắc Uống Nước Inochi",
+          "url": "https://s.shopee.vn/1W1jabyPYK"
+        }
+      ]
+    },
+    {
+      "code": "53",
+      "code_num": 53,
+      "label": "Mã 53",
+      "video_title": "Thức khuya mất ngủ làm trái tim tăng ca suốt đêm thế nào?",
+      "category_id": "thiet_bi",
+      "category_label": "Máy đo & Dụng cụ",
+      "store": "Xiaomi Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Đồng Hồ Thông Minh Theo Dõi Giấc Ngủ Xiaomi Smart Band 11",
+          "url": "https://s.shopee.vn/80FKtsFmqb"
+        }
+      ]
+    },
+    {
+      "code": "52",
+      "code_num": 52,
+      "label": "Mã 52",
+      "video_title": "Ngộ Độc Thực Phẩm Tăng 182%: 4 Lỗ Hổng & Sơ Cứu Chuẩn 115",
+      "category_id": "bep_dinh_duong",
+      "category_label": "Bếp sạch & Nước ấm",
+      "store": "Inochi Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Combo 5 Hộp Chữ Nhật Đựng Thực Phẩm Tủ Lạnh Inochi",
+          "url": "https://s.shopee.vn/7KzWXPUcGP"
+        }
+      ]
+    },
+    {
+      "code": "51",
+      "code_num": 51,
+      "label": "Mã 51",
+      "video_title": "Mỡ máu xấu LDL cao dù ăn kiêng: Bí mật 70% từ gan",
+      "category_id": "cham_soc",
+      "category_label": "Chăm sóc hằng ngày",
+      "store": "PepsiCo Foods VN",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Yến Mạch Nguyên Cám Cán Dẹt Quaker Oats 800g",
+          "url": "https://s.shopee.vn/8KsD5aBa3u"
+        }
+      ]
+    },
+    {
+      "code": "50",
+      "code_num": 50,
+      "label": "Mã 50",
+      "video_title": "Mờ Mắt Như Sương Sau Tiệc Rượu: Cờ Đỏ Ngộ Độc Methanol",
+      "category_id": "bep_dinh_duong",
+      "category_label": "Bếp sạch & Nước ấm",
+      "store": "Trà Hùng Phát Official",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Trà Gừng Túi Lọc Ấm Bụng Hùng Phát",
+          "url": "https://s.shopee.vn/40j8ROMDvJ"
+        }
+      ]
+    },
+    {
+      "code": "49",
+      "code_num": 49,
+      "label": "Mã 49",
+      "video_title": "Ho kéo dài trên 3 tuần: Khi nào là cờ đỏ cần chụp phổi?",
+      "category_id": "cham_soc",
+      "category_label": "Chăm sóc hằng ngày",
+      "store": "Famapro Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Combo 10 Hộp Khẩu Trang Y Tế 3 Lớp Famapro 5D Mask",
+          "url": "https://s.shopee.vn/9pgz55tXPv"
+        }
+      ]
+    },
+    {
+      "code": "48",
+      "code_num": 48,
+      "label": "Mã 48",
+      "video_title": "Hóc Xương Cá Nuốt Cơm Nguội: Vì Sao Dễ Thủng Thực Quản?",
+      "category_id": "bep_dinh_duong",
+      "category_label": "Bếp sạch & Nước ấm",
+      "store": "Inochi Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Hộp Đựng Thuốc & Dụng Cụ Sơ Cứu Gia Đình Inochi Okina",
+          "url": "https://s.shopee.vn/qm2cJMB4B"
+        }
+      ]
+    },
+    {
+      "code": "47",
+      "code_num": 47,
+      "label": "Mã 47",
+      "video_title": "Đau Quặn Dưới Sườn Phải Sau Tiệc Dầu Mỡ: Coi Chừng Sỏi Mật",
+      "category_id": "bep_dinh_duong",
+      "category_label": "Bếp sạch & Nước ấm",
+      "store": "Inochi Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Hộp Cơm Thủy Tinh Chịu Nhiệt Inochi Nikko Kèm Túi Giữ Nhiệt",
+          "url": "https://s.shopee.vn/6VQX6p5Snj"
+        }
+      ]
+    },
+    {
+      "code": "46",
+      "code_num": 46,
+      "label": "Mã 46",
+      "video_title": "Đảo Thứ Tự Gắp Đũa: Rau Trước Cơm Sau Giảm Vọt Đường Máu",
+      "category_id": "thiet_bi",
+      "category_label": "Máy đo & Dụng cụ",
+      "store": "SINOCARE VIETNAM OFFICIAL",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Máy Đo Đường Huyết Safe Accu 2 Sinocare",
+          "url": "https://s.shopee.vn/80FFwV9Z3J"
+        }
+      ]
+    },
+    {
+      "code": "45",
+      "code_num": 45,
+      "label": "Mã 45",
+      "video_title": "Cú Lừa Hạ Sốt Sốt Xuất Huyết: Ngày 3–6 Nguy Hiểm Nhất",
+      "category_id": "thiet_bi",
+      "category_label": "Máy đo & Dụng cụ",
+      "store": "HOMCA Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Nhiệt Kế Điện Tử Đầu Mềm Microlife MT550",
+          "url": "https://s.shopee.vn/gSlxFU7aF"
+        }
+      ]
+    },
+    {
+      "code": "44",
+      "code_num": 44,
+      "label": "Mã 44",
+      "video_title": "Thuốc Giả Đại Bổ Hoàn Trộn Tân Dược HẠI GAN THẬN Ra Sao?",
+      "category_id": "bep_dinh_duong",
+      "category_label": "Bếp sạch & Nước ấm",
+      "store": "Inochi Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Hộp Đựng Thuốc Gia Đình Chia Ngăn Inochi Okina",
+          "url": "https://s.shopee.vn/qm2cJMB4B"
+        }
+      ]
+    },
+    {
+      "code": "43",
+      "code_num": 43,
+      "label": "Mã 43",
+      "video_title": "Tắm Nước Quá Nóng Mùa Đông: Vì Sao Dễ Choáng & Đột Quỵ?",
+      "category_id": "giac_ngu_giu_am",
+      "category_label": "Giữ ấm & Giấc ngủ",
+      "store": "Fujihome Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Máy Sưởi Gốm Ấm Phòng Không Khô Da Fujihome",
+          "url": "https://s.shopee.vn/20y2M5fZqO"
+        }
+      ]
+    },
+    {
+      "code": "42",
+      "code_num": 42,
+      "label": "Mã 42",
+      "video_title": "Nước Luộc Thịt Để Qua Đêm: Đun Sôi Lại Có Hết Độc Tố?",
+      "category_id": "bep_dinh_duong",
+      "category_label": "Bếp sạch & Nước ấm",
+      "store": "Inochi Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Combo 5 Hộp Chữ Nhật Đựng Thực Phẩm Tủ Lạnh Inochi",
+          "url": "https://s.shopee.vn/7KzWXPUcGP"
+        }
+      ]
+    },
+    {
+      "code": "41",
+      "code_num": 41,
+      "label": "Mã 41",
+      "video_title": "Gan Nhiễm Mỡ Ở Người Gầy: 4 Thói Quen Bếp Việt Hại Gan",
+      "category_id": "bep_dinh_duong",
+      "category_label": "Bếp sạch & Nước ấm",
+      "store": "Inochi Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Combo 5 Hộp Chữ Nhật Đựng Thực Phẩm Tủ Lạnh Inochi",
+          "url": "https://s.shopee.vn/7KzWXPUcGP"
+        }
+      ]
+    },
+    {
+      "code": "40",
+      "code_num": 40,
+      "label": "Mã 40",
+      "video_title": "Thịt Lợn Giả Thịt Bò: 3 Giây Nhận Biết Ngoài Chợ Chuẩn Xác",
+      "category_id": "bep_dinh_duong",
+      "category_label": "Bếp sạch & Nước ấm",
+      "store": "Inochi Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Combo 5 Hộp Chữ Nhật Đựng Thực Phẩm Tủ Lạnh Inochi",
+          "url": "https://s.shopee.vn/7KzWXPUcGP"
+        }
+      ]
+    },
+    {
+      "code": "39",
+      "code_num": 39,
+      "label": "Mã 39",
+      "video_title": "Phân Biệt Cúm Mùa, RSV Và Viêm Não Mô Cầu Qua 3 Dấu Hiệu",
+      "category_id": "thiet_bi",
+      "category_label": "Máy đo & Dụng cụ",
+      "store": "HOMCA Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Nhiệt Kế Điện Tử Đầu Mềm Microlife MT550",
+          "url": "https://s.shopee.vn/gSlxFU7aF"
+        }
+      ]
+    },
+    {
+      "code": "38",
+      "code_num": 38,
+      "label": "Mã 38",
+      "video_title": "Nhịn Ăn 1 Bữa Mỗi Ngày (OMAD): Rút Mỡ Hay Hại Túi Mật?",
+      "category_id": "thiet_bi",
+      "category_label": "Máy đo & Dụng cụ",
+      "store": "Xiaomi Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Cân Sức Khoẻ Điện Tử Thông Minh Xiaomi Mijia S400",
+          "url": "https://s.shopee.vn/5VXq6wklf3"
+        }
+      ]
+    },
+    {
+      "code": "37",
+      "code_num": 37,
+      "label": "Mã 37",
+      "video_title": "Kiêng Đường Và Cơm Trắng Có Bỏ Đói Được Khối U Không?",
+      "category_id": "cham_soc",
+      "category_label": "Chăm sóc hằng ngày",
+      "store": "PepsiCo Foods VN",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Yến Mạch Nguyên Cám Cán Dẹt Quaker Oats 800g",
+          "url": "https://s.shopee.vn/8KsD5aBa3u"
+        }
+      ]
+    },
+    {
+      "code": "36",
+      "code_num": 36,
+      "label": "Mã 36",
+      "video_title": "Huyết Áp Vọt Cao Sáng Mùa Lạnh: Giải Mã Tận Gốc & Cách Phòng",
+      "category_id": "thiet_bi",
+      "category_label": "Máy đo & Dụng cụ",
+      "store": "OMRON HEALTHCARE OFFICIAL",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Máy Đo Huyết Áp Bắp Tay Tự Động OMRON HEM-7156",
+          "url": "https://s.shopee.vn/8poI4SUaix"
+        }
+      ]
+    },
+    {
+      "code": "35",
+      "code_num": 35,
+      "label": "Mã 35",
+      "video_title": "Ho Viêm Họng Mùa Lạnh: Vì Sao Kháng Sinh Đánh Nhầm Quân?",
+      "category_id": "cham_soc",
+      "category_label": "Chăm sóc hằng ngày",
+      "store": "Famapro Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Combo 10 Hộp Khẩu Trang Y Tế 3 Lớp Famapro 5D Mask",
+          "url": "https://s.shopee.vn/9pgz55tXPv"
+        }
+      ]
+    },
+    {
+      "code": "34",
+      "code_num": 34,
+      "label": "Mã 34",
+      "video_title": "Đi Bộ Nhẹ 10 Phút Sau Bữa Cơm Hạ Đường Trong Máu Thế Nào?",
+      "category_id": "thiet_bi",
+      "category_label": "Máy đo & Dụng cụ",
+      "store": "Xiaomi Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Đồng Hồ Thông Minh Theo Dõi Bước Chân Xiaomi Smart Band 11",
+          "url": "https://s.shopee.vn/80FKtsFmqb"
+        }
+      ]
+    },
+    {
+      "code": "33",
+      "code_num": 33,
+      "label": "Mã 33",
+      "video_title": "Rượu Bia Hạ Huyết Áp Giả Rồi Vọt Đỉnh Nửa Đêm Thế Nào?",
+      "category_id": "thiet_bi",
+      "category_label": "Máy đo & Dụng cụ",
+      "store": "OMRON HEALTHCARE OFFICIAL",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Máy Đo Huyết Áp Bắp Tay Tự Động OMRON HEM-7156",
+          "url": "https://s.shopee.vn/8poI4SUaix"
+        }
+      ]
+    },
+    {
+      "code": "32",
+      "code_num": 32,
+      "label": "Mã 32",
+      "video_title": "Huyết Áp Vọt Cao Sáng Mùa Lạnh: 4 Sai Lầm Cần Tránh Ngay",
+      "category_id": "thiet_bi",
+      "category_label": "Máy đo & Dụng cụ",
+      "store": "OMRON HEALTHCARE OFFICIAL",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Máy Đo Huyết Áp Bắp Tay Tự Động OMRON HEM-7156",
+          "url": "https://s.shopee.vn/8poI4SUaix"
+        }
+      ]
+    },
+    {
+      "code": "31",
+      "code_num": 31,
+      "label": "Mã 31",
+      "video_title": "Ăn Lẩu Mùa Lạnh Sai Cách: 3 Cú Sốc Cho Thực Quản Và Thận",
+      "category_id": "cham_soc",
+      "category_label": "Chăm sóc hằng ngày",
+      "store": "JYooHome Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Set 5 Đôi Đũa Inox 304 Kháng Khuẩn Chống Ẩm Mốc JYooHome",
+          "url": "https://s.shopee.vn/70MpVBu0MX"
+        }
+      ]
+    },
+    {
+      "code": "30",
+      "code_num": 30,
+      "label": "Mã 30",
+      "video_title": "U Tuyến Giáp: Vì Sao Siêu Âm Tới 68% Có Nhân Mà Ít Ai Biết?",
+      "category_id": "bep_dinh_duong",
+      "category_label": "Bếp sạch & Nước ấm",
+      "store": "Lock&Lock Official Store",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Bình Giữ Nhiệt Lock&Lock Energetic One-Touch LHC3249",
+          "url": "https://s.shopee.vn/7fcL628Pok"
+        }
+      ]
+    },
     {
       "code": "29",
       "code_num": 29,
