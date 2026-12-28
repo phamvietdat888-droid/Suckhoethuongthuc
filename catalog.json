@@ -4,7 +4,7 @@
   "medical_disclaimer": "Nội dung mang tính thông tin, tham khảo; không thay thế chẩn đoán và điều trị của bác sĩ. Nếu có triệu chứng bất thường, bạn hãy đến cơ sở y tế gần nhất.",
   "supplement_disclaimer": "Thực phẩm này không phải là thuốc, không có tác dụng thay thế thuốc chữa bệnh.",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết; kênh có thể nhận hoa hồng nhỏ khi bạn đặt mua qua link mà giá sản phẩm bạn trả không đổi.",
-  "updated_at": "2026-12-27 23:36 (+07:00)",
+  "updated_at": "2026-12-28 07:09 (+07:00)",
   "ready_count": 16,
   "ready_items": [
     {
@@ -265,6 +265,21 @@
     }
   ],
   "updating_codes": [
+    {
+      "code": "29",
+      "label": "Mã 29",
+      "video_title": "Miếng bọt biển rửa bát cũ: Thủ phạm gây suy thận cấp?"
+    },
+    {
+      "code": "28",
+      "label": "Mã 28",
+      "video_title": "Đi tiêu thưa 3–4 ngày mới đi: Chuyện gì trong đại tràng?"
+    },
+    {
+      "code": "27",
+      "label": "Mã 27",
+      "video_title": "Tự mua Tamiflu trị cúm mùa tại nhà: Hiểm hoạ khó lường"
+    },
     {
       "code": "25",
       "label": "Mã 25",
