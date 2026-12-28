@@ -4,9 +4,57 @@
   "medical_disclaimer": "Nội dung mang tính thông tin, tham khảo; không thay thế chẩn đoán và điều trị của bác sĩ. Nếu có triệu chứng bất thường, bạn hãy đến cơ sở y tế gần nhất.",
   "supplement_disclaimer": "Thực phẩm này không phải là thuốc, không có tác dụng thay thế thuốc chữa bệnh.",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết; kênh có thể nhận hoa hồng nhỏ khi bạn đặt mua qua link mà giá sản phẩm bạn trả không đổi.",
-  "updated_at": "2026-12-28 17:01 (+07:00)",
-  "ready_count": 16,
+  "updated_at": "2026-12-28 21:01 (+07:00)",
+  "ready_count": 29,
   "ready_items": [
+    {
+      "code": "29",
+      "code_num": 29,
+      "label": "Mã 29",
+      "video_title": "Miếng bọt biển rửa bát cũ: Thủ phạm gây suy thận cấp?",
+      "category_id": "cham_soc",
+      "category_label": "Chăm sóc hằng ngày",
+      "store": "3M Official Shop",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Miếng rửa chén hạt nổi 3M Scotch-Brite Scrub Dots",
+          "url": "https://s.shopee.vn/7KzfssJX8j"
+        }
+      ]
+    },
+    {
+      "code": "28",
+      "code_num": 28,
+      "label": "Mã 28",
+      "video_title": "Đi tiêu thưa 3–4 ngày mới đi: Chuyện gì trong đại tràng?",
+      "category_id": "bep_dinh_duong",
+      "category_label": "Bếp sạch & Nước ấm",
+      "store": "Inochi - Cửa Hàng Chính Hãng",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Ghế kê chân đi vệ sinh Inochi Notoro",
+          "url": "https://s.shopee.vn/8VBdHO6peQ"
+        }
+      ]
+    },
+    {
+      "code": "27",
+      "code_num": 27,
+      "label": "Mã 27",
+      "video_title": "Tự mua Tamiflu trị cúm mùa tại nhà: Hiểm hoạ khó lường",
+      "category_id": "thiet_bi",
+      "category_label": "Máy đo & Dụng cụ",
+      "store": "Microlife store HCM",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Nhiệt kế điện tử đầu mềm Microlife MT550",
+          "url": "https://s.shopee.vn/40jDvCceHU"
+        }
+      ]
+    },
     {
       "code": "26",
       "code_num": 26,
@@ -20,6 +68,22 @@
         {
           "name": "[COMBO 10 HỘP] Khẩu trang y tế 3 lớp Famapro 5D Mask quai thun hộp 10 cái",
           "url": "https://s.shopee.vn/9pgz55tXPv"
+        }
+      ]
+    },
+    {
+      "code": "25",
+      "code_num": 25,
+      "label": "Mã 25",
+      "video_title": "Thủng dạ dày vì cố chịu đau bụng ôn thi cuối năm",
+      "category_id": "bep_dinh_duong",
+      "category_label": "Bếp sạch & Nước ấm",
+      "store": "INOCHI",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "hộp thuỷ tinh Inochi Nikko kèm túi giữ nhiệt Yoshino mang cơm đi làm",
+          "url": "https://s.shopee.vn/6VQX6p5Snj"
         }
       ]
     },
@@ -72,6 +136,22 @@
       ]
     },
     {
+      "code": "21",
+      "code_num": 21,
+      "label": "Mã 21",
+      "video_title": "Chó mèo cào xước nhẹ: Vì sao cần rửa 15 phút & tiêm phòng?",
+      "category_id": "cham_soc",
+      "category_label": "Chăm sóc hằng ngày",
+      "store": "Unilever - Chăm Sóc Cá Nhân",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Nước Rửa Tay Lifebuoy Bảo Vệ Khỏi 99,9% Vi Khuẩn Gây Bệnh Hỗ Trợ Cùng Đề Kháng Da Tự Nhiên 450G",
+          "url": "https://s.shopee.vn/6VQTPslZMX"
+        }
+      ]
+    },
+    {
       "code": "20",
       "code_num": 20,
       "label": "Mã 20",
@@ -84,6 +164,54 @@
         {
           "name": "Kính Bảo Hộ Chống Hóa Chất Văng Bắn 3M 1621 Và 1621AF Chống Đọng Sương",
           "url": "https://s.shopee.vn/7Ag8cyKJUM"
+        }
+      ]
+    },
+    {
+      "code": "19",
+      "code_num": 19,
+      "label": "Mã 19",
+      "video_title": "Đốt than phòng kín mùa rét: Vì sao khí CO cướp ghế hồng cầu?",
+      "category_id": "giac_ngu_giu_am",
+      "category_label": "Giữ ấm & Giấc ngủ",
+      "store": "FUJIHOME VIỆT NAM",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Máy sưởi gốm không khô da nhập khẩu FUJIHOME, quạt sưởi ấm phòng 10–20m² tạo ẩm tiết kiệm điện tự ngắt không đốt ô-xy",
+          "url": "https://s.shopee.vn/20y2M5fZqO"
+        }
+      ]
+    },
+    {
+      "code": "18",
+      "code_num": 18,
+      "label": "Mã 18",
+      "video_title": "Đường huyết lúc cao lúc thấp mùa lạnh: 4 công tắc ẩn",
+      "category_id": "thiet_bi",
+      "category_label": "Máy đo & Dụng cụ",
+      "store": "SINOCARE VIETNAM OFFICIAL",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Máy Đo Đường Huyết Safe Accu 2 Chính Hãng Sinocare Tặng Kèm 50 Que Và 50 Kim",
+          "url": "https://s.shopee.vn/80FFwV9Z3J"
+        }
+      ]
+    },
+    {
+      "code": "17",
+      "code_num": 17,
+      "label": "Mã 17",
+      "video_title": "Ăn khuya sát giờ ngủ: Nằm nghiêng bên nào tránh trào ngược?",
+      "category_id": "giac_ngu_giu_am",
+      "category_label": "Giữ ấm & Giấc ngủ",
+      "store": "Gối nệm công thái học EMA",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Gối chống trào ngược dạ dày người lớn EMA",
+          "url": "https://s.shopee.vn/8AYfomiOuU"
         }
       ]
     },
@@ -200,6 +328,38 @@
       ]
     },
     {
+      "code": "09",
+      "code_num": 9,
+      "label": "Mã 09",
+      "video_title": "Ù tai nghe kém một bên mùa lạnh: Đừng bỏ lỡ 72 giờ vàng",
+      "category_id": "giac_ngu_giu_am",
+      "category_label": "Giữ ấm & Giấc ngủ",
+      "store": "Gian hàng chính hãng Shopee",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "các mẫu Phụ Kiện Giữ Ấm Đầu Tai, Khăn Mũ Len Giữ Nhiệt Chính Hãng YODY Official Store",
+          "url": "https://s.shopee.vn/W9Ll6hhGX"
+        }
+      ]
+    },
+    {
+      "code": "08",
+      "code_num": 8,
+      "label": "Mã 08",
+      "video_title": "Méo miệng mùa rét: Phân biệt liệt dây 7 với đột quỵ não",
+      "category_id": "giac_ngu_giu_am",
+      "category_label": "Giữ ấm & Giấc ngủ",
+      "store": "Gian hàng chính hãng Shopee",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Đai Chườm Ấm Thảo Dược Cổ Vai Gáy Cắm Điện HAPAKU Chính Hãng",
+          "url": "https://s.shopee.vn/LpvYhgyPs"
+        }
+      ]
+    },
+    {
       "code": "07",
       "code_num": 7,
       "label": "Mã 07",
@@ -228,6 +388,22 @@
         {
           "name": "Bình Giữ Nhiệt Lock&Lock Energetic One-Touch LHC3249 Chính Hãng",
           "url": "https://s.shopee.vn/7fcL628Pok"
+        }
+      ]
+    },
+    {
+      "code": "05",
+      "code_num": 5,
+      "label": "Mã 05",
+      "video_title": "Tự uống thuốc trị viêm xoang: Coi chừng ổ mủ tràn hốc mắt",
+      "category_id": "thiet_bi",
+      "category_label": "Máy đo & Dụng cụ",
+      "store": "Nhà Thuốc An Khang Chính Hãng",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "dụng cụ vệ sinh mũi NeilMed Sinus Rinse chính hãng",
+          "url": "https://s.shopee.vn/4VfUWH2jU8"
         }
       ]
     },
@@ -262,73 +438,39 @@
           "url": "https://s.shopee.vn/8poI4SUaix"
         }
       ]
-    }
-  ],
-  "updating_codes": [
-    {
-      "code": "29",
-      "label": "Mã 29",
-      "video_title": "Miếng bọt biển rửa bát cũ: Thủ phạm gây suy thận cấp?"
-    },
-    {
-      "code": "28",
-      "label": "Mã 28",
-      "video_title": "Đi tiêu thưa 3–4 ngày mới đi: Chuyện gì trong đại tràng?"
-    },
-    {
-      "code": "27",
-      "label": "Mã 27",
-      "video_title": "Tự mua Tamiflu trị cúm mùa tại nhà: Hiểm hoạ khó lường"
-    },
-    {
-      "code": "25",
-      "label": "Mã 25",
-      "video_title": "Thủng dạ dày vì cố chịu đau bụng ôn thi cuối năm"
-    },
-    {
-      "code": "21",
-      "label": "Mã 21",
-      "video_title": "Chó Mèo Cào Xước Nhẹ: Vì Sao CẦN RỬA 15 PHÚT & Tiêm Phòng?"
-    },
-    {
-      "code": "19",
-      "label": "Mã 19",
-      "video_title": "Đốt Than Phòng Kín Mùa Rét: Vì Sao Khí Co CƯỚP GHẾ HỒNG CẦU?"
-    },
-    {
-      "code": "18",
-      "label": "Mã 18",
-      "video_title": "Đường huyết lúc cao lúc thấp mùa lạnh: 4 công tắc ẩn"
-    },
-    {
-      "code": "17",
-      "label": "Mã 17",
-      "video_title": "Ăn khuya sát giờ ngủ: Nằm nghiêng bên nào tránh trào ngược?"
-    },
-    {
-      "code": "09",
-      "label": "Mã 09",
-      "video_title": "Ù Tai Nghe Kém Một Bên Mùa Lạnh: ĐỪNG BỎ LỠ 72 GIỜ VÀNG"
-    },
-    {
-      "code": "08",
-      "label": "Mã 08",
-      "video_title": "Méo Miệng Mùa Rét: Phân Biệt LIỆT DÂY 7 Với ĐỘT QUỴ NÃO"
-    },
-    {
-      "code": "05",
-      "label": "Mã 05",
-      "video_title": "Tự uống thuốc trị viêm xoang: Coi chừng ổ mủ tràn hốc mắt"
     },
     {
       "code": "02",
+      "code_num": 2,
       "label": "Mã 02",
-      "video_title": "Đau mỏi cổ vai lưng mất ngủ: Vòng xoắn cơ siết mạch máu"
+      "video_title": "Đau mỏi cổ vai lưng mất ngủ: Vòng xoắn cơ siết mạch máu",
+      "category_id": "giac_ngu_giu_am",
+      "category_label": "Giữ ấm & Giấc ngủ",
+      "store": "Gian hàng chính hãng Shopee",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Đệm Massage Toàn Thân có sưởi ấm nhẹ",
+          "url": "https://s.shopee.vn/1D5ABjbHS"
+        }
+      ]
     },
     {
       "code": "01",
+      "code_num": 1,
       "label": "Mã 01",
-      "video_title": "Chảy máu chân răng dù đánh 3 lần ngày: Sai ở cách chải"
+      "video_title": "Chảy máu chân răng dù đánh 3 lần ngày: Sai ở cách chải",
+      "category_id": "thiet_bi",
+      "category_label": "Máy đo & Dụng cụ",
+      "store": "Gian hàng chính hãng Shopee",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Máy tăm nước không dây chính hãng Lock&Lock ENR156BLU",
+          "url": "https://s.shopee.vn/9ph0s4Qh11"
+        }
+      ]
     }
-  ]
+  ],
+  "updating_codes": []
 }
