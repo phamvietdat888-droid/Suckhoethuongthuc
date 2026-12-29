@@ -4,9 +4,57 @@
   "medical_disclaimer": "Nội dung mang tính thông tin, tham khảo; không thay thế chẩn đoán và điều trị của bác sĩ. Nếu có triệu chứng bất thường, bạn hãy đến cơ sở y tế gần nhất.",
   "supplement_disclaimer": "Thực phẩm này không phải là thuốc, không có tác dụng thay thế thuốc chữa bệnh.",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết; kênh có thể nhận hoa hồng nhỏ khi bạn đặt mua qua link mà giá sản phẩm bạn trả không đổi.",
-  "updated_at": "2026-12-29 02:57 (+07:00)",
-  "ready_count": 68,
+  "updated_at": "2026-12-29 19:42 (+07:00)",
+  "ready_count": 71,
   "ready_items": [
+    {
+      "code": "71",
+      "code_num": 71,
+      "label": "Mã 71",
+      "video_title": "Tự sắc nước lá cây uống \"mát gan\": Coi chừng suy gan cấp",
+      "category_id": "bep_dinh_duong",
+      "category_label": "Bếp sạch & Nước ấm",
+      "store": "Điện Máy Hà Nội",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Bình pha trà thuỷ tinh chịu nhiệt Borosilicate Lock&Lock LLG020 1L",
+          "url": "https://s.shopee.vn/5VY3DmJdGp"
+        }
+      ]
+    },
+    {
+      "code": "70",
+      "code_num": 70,
+      "label": "Mã 70",
+      "video_title": "Tăng huyết áp có cần kiêng cà phê không? Sự thật y khoa",
+      "category_id": "thiet_bi",
+      "category_label": "Máy đo & Dụng cụ",
+      "store": "MEDICAL STORE HCM",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Máy đo huyết áp bắp tay tự động OMRON HEM-7156",
+          "url": "https://s.shopee.vn/6fk0buoRti"
+        }
+      ]
+    },
+    {
+      "code": "69",
+      "code_num": 69,
+      "label": "Mã 69",
+      "video_title": "Chảy máu cam đừng ngửa cổ ra sau: Nguy cơ sặc đường thở",
+      "category_id": "giac_ngu_giu_am",
+      "category_label": "Giữ ấm & Giấc ngủ",
+      "store": "GIGA Digital Official",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "Máy tạo độ ẩm không khí phòng ngủ Deerma DEM-F628S 5L",
+          "url": "https://s.shopee.vn/2Lb1RwJmo3"
+        }
+      ]
+    },
     {
       "code": "68",
       "code_num": 68,
@@ -1096,21 +1144,5 @@
       ]
     }
   ],
-  "updating_codes": [
-    {
-      "code": "71",
-      "label": "Mã 71",
-      "video_title": "Tự sắc nước lá cây uống \"mát gan\": Coi chừng suy gan cấp"
-    },
-    {
-      "code": "70",
-      "label": "Mã 70",
-      "video_title": "Tăng huyết áp có cần kiêng cà phê không? Sự thật y khoa"
-    },
-    {
-      "code": "69",
-      "label": "Mã 69",
-      "video_title": "Chảy máu cam đừng ngửa cổ ra sau: Nguy cơ sặc đường thở"
-    }
-  ]
+  "updating_codes": []
 }
