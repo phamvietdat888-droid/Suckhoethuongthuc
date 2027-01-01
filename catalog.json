@@ -4,7 +4,7 @@
   "medical_disclaimer": "Nội dung mang tính thông tin, tham khảo; không thay thế chẩn đoán và điều trị của bác sĩ. Nếu có triệu chứng bất thường, bạn hãy đến cơ sở y tế gần nhất.",
   "supplement_disclaimer": "Thực phẩm này không phải là thuốc, không có tác dụng thay thế thuốc chữa bệnh.",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết; kênh có thể nhận hoa hồng nhỏ khi bạn đặt mua qua link mà giá sản phẩm bạn trả không đổi.",
-  "updated_at": "2027-01-01 22:59 (+07:00)",
+  "updated_at": "2027-01-02 01:20 (+07:00)",
   "ready_count": 72,
   "ready_items": [
     {
@@ -1161,6 +1161,21 @@
     }
   ],
   "updating_codes": [
+    {
+      "code": "83",
+      "label": "Mã 83",
+      "video_title": "Uống rượu bia khi bụng đói gây hạ đường huyết thế nào?"
+    },
+    {
+      "code": "82",
+      "label": "Mã 82",
+      "video_title": "Ngủ trưa quá 30 phút dậy càng mệt do quán tính giấc ngủ"
+    },
+    {
+      "code": "81",
+      "label": "Mã 81",
+      "video_title": "Đi bộ vài bước đã hụt hơi: Coi chừng dấu hiệu hở van tim"
+    },
     {
       "code": "80",
       "label": "Mã 80",
