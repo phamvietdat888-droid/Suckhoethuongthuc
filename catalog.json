@@ -4,9 +4,25 @@
   "medical_disclaimer": "Nội dung mang tính thông tin, tham khảo; không thay thế chẩn đoán và điều trị của bác sĩ. Nếu có triệu chứng bất thường, bạn hãy đến cơ sở y tế gần nhất.",
   "supplement_disclaimer": "Thực phẩm này không phải là thuốc, không có tác dụng thay thế thuốc chữa bệnh.",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết; kênh có thể nhận hoa hồng nhỏ khi bạn đặt mua qua link mà giá sản phẩm bạn trả không đổi.",
-  "updated_at": "2027-01-02 01:20 (+07:00)",
-  "ready_count": 72,
+  "updated_at": "2027-01-02 13:10 (+07:00)",
+  "ready_count": 73,
   "ready_items": [
+    {
+      "code": "77",
+      "code_num": 77,
+      "label": "Mã 77",
+      "video_title": "Dùng chung thớt dao sống chín tráng nước sôi coi chừng",
+      "category_id": "bep_dinh_duong",
+      "category_label": "Bếp sạch & Nước ấm",
+      "store": "Gian hàng chính hãng Shopee",
+      "has_supplement": false,
+      "products": [
+        {
+          "name": "4 thớt INOCHI kèm khay đỡ ráo nước nhựa PP kháng khuẩn phân màu sống – chín",
+          "url": "https://s.shopee.vn/40jLBIXyRI"
+        }
+      ]
+    },
     {
       "code": "73",
       "code_num": 73,
@@ -1190,11 +1206,6 @@
       "code": "78",
       "label": "Mã 78",
       "video_title": "Bụi mịn PM2.5 chạm ngưỡng tím hại tim phổi mắt thế nào?"
-    },
-    {
-      "code": "77",
-      "label": "Mã 77",
-      "video_title": "Dùng chung thớt dao sống chín tráng nước sôi coi chừng"
     },
     {
       "code": "76",
